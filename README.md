@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="kivi-logo.png" width="140" alt="KiVi Tech logo"/>
-
-# KiVi Tech
-
-### Kiran + Vineeth. We turn ideas into working AI products.
-
-**Ki** from Kiran, **Vi** from Vineeth: a two-person build team from Bengaluru, India.
+<img src="kivi-banner.png" width="100%" alt="KiVi Tech"/>
 
 ![Based in Bengaluru](https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-0D1121?style=for-the-badge&labelColor=5CE1E6&color=0D1121)
 ![Focus](https://img.shields.io/badge/Focus-AI%20products-0D1121?style=for-the-badge&labelColor=5CE1E6&color=0D1121)
@@ -35,7 +29,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-111111?style=flat-square&logo=openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-111111?style=flat-square)
 
 ## Hackathons
 
@@ -49,16 +43,9 @@
 2. **Ship a working prototype, not slides.** If it doesn't run, it doesn't count.
 3. **Make AI do the central job.** Take the AI out and the product should stop working.
 
-## Team
-
-| Member | Role | Links |
-| --- | --- | --- |
-| **Kiran Ramgade** | Mobile & AI developer (Flutter, Android, LLM apps) | [GitHub](https://github.com/kiranramgade12) · [LinkedIn](https://www.linkedin.com/in/kiranramgade/) |
-| **Vineeth** | Developer | |
-
 ## Let's build together
 
-Running a hackathon or looking for builders? Reach out on [LinkedIn](https://www.linkedin.com/in/kiranramgade/).
+Running a hackathon or looking for builders? Open an issue in this repo and we'll get back to you.
 
 <div align="center">
 
