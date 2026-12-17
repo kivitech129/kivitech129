@@ -43,6 +43,13 @@
 2. **Ship a working prototype, not slides.** If it doesn't run, it doesn't count.
 3. **Make AI do the central job.** Take the AI out and the product should stop working.
 
+## Founders
+
+| Founder | Role | Links |
+| --- | --- | --- |
+| **Kiran** | Mobile & AI developer | [GitHub](https://github.com/kiranramgade12) · [LinkedIn](https://www.linkedin.com/in/kiranramgade/) |
+| **Vineeth** | Full-stack developer | |
+
 ## Let's build together
 
 Running a hackathon or looking for builders? Open an issue in this repo and we'll get back to you.
